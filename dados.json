@@ -1,0 +1,37 @@
+{
+ "jogos": [
+  {
+   "id": "god-of-war-ii",
+   "nome": "God of War II",
+   "descricao": "",
+   "foto": "",
+   "banner": "",
+   "logo": "",
+   "imagens": [],
+   "estado": "apagado",
+   "atualizando": false,
+   "link": "",
+   "versoes": [],
+   "historico": [],
+   "arquivos": []
+  }
+ ],
+ "avisos": [
+  {
+   "id": 1,
+   "tipo": "aviso",
+   "titulo": "GOD OF WAR COLECTION",
+   "texto": "VAI ESTAR DISPONÍVEL A PARTIR DAS 22 HORAS ENTÃO FICA LIGADO A TODOS OS AVISOS E ATUALIZAÇÕES DO APLICATIVO",
+   "criado_em": "2026-12-24T19:50:52Z",
+   "onde": "ambos",
+   "imagem": ""
+  }
+ ],
+ "tema": {
+  "links": {
+   "instagram": "https://www.instagram.com/no_talentt1?lqvp=MXR4MTd6NHVncTdmag==",
+   "youtube": "https://youtube.com/@maxhub-t9d?si=1E3BvDm2jUz05VuQ"
+  }
+ },
+ "atualizado": 1798181231849
+}
