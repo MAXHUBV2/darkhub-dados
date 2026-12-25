@@ -1,6 +1,26 @@
 {
  "jogos": [
   {
+   "id": "dh-1798212040156",
+   "nome": "God of War Collection",
+   "descricao": "Kratos busca vingança contra Zeus após ser traído pelo próprio pai dos deuses. Em sua jornada, enfrenta criaturas mitológicas, derrota o Colosso de Rodes e desafia o poder do Olimpo para mudar seu destino.\n\nO port oferece suporte para GPUs Mali e Adreno, com possibilidade de alcançar até 60 FPS, dependendo do dispositivo e da versão utilizada.",
+   "foto": "https://github.com/MAXHUBV2/darkhub-dados/releases/download/arquivos/1798212007965-god_of_war_collection_ps_vita.png",
+   "banner": "https://github.com/MAXHUBV2/darkhub-dados/releases/download/arquivos/1798212027495-1798211983214.jpg",
+   "logo": "",
+   "imagens": [],
+   "estado": "todos",
+   "atualizando": false,
+   "link": "https://github.com/MAXHUBV2/darkhub-dados/releases/download/arquivos/1798211880614-God_of_War_Collection.apk",
+   "versoes": [],
+   "historico": [],
+   "arquivos": [
+    941265630,
+    941274579,
+    941275579,
+    941276180
+   ]
+  },
+  {
    "id": "god-of-war-ii",
    "nome": "God of War II",
    "descricao": "",
@@ -28,5 +48,5 @@
   }
  ],
  "tema": {},
- "atualizado": 1798181290160
+ "atualizado": 1798212041832
 }
